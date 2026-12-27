@@ -1,4 +1,4 @@
-name: Build Player
+name: Aralab Player
 on: [push, workflow_dispatch]
 jobs:
   apk:
